@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+# Node
+frontend/node_modules/
+# Models and data
+*.h5
+*.pt
+*.pkl
+*.mp4
+*.avi
+*.npy
+*.gif
+dataset/
+processed/
+assets/demo.gif

@@ -1,0 +1,12 @@
+_output:
+- - J
+  - J
+  - J
+  - J
+  - J
+  - J
+- []
+draw_landmarks_flag: false
+fingerspelling_mode: false
+number_mode: false
+output: []

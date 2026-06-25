@@ -1,0 +1,10 @@
+Flask==2.3.3
+Flask-CORS==4.0.0
+opencv-python==4.9.0.80
+mediapipe==0.10.9
+numpy==1.26.4
+Pillow==10.0.1
+autocorrect==2.6.1
+tensorflow==2.14.0
+scikit-learn==1.2.0
+PyYAML==6.0.1
